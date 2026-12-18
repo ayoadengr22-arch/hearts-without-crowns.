@@ -32,7 +32,7 @@ const NAME_COLORS: Record<string, string> = {
 const font = "Georgia, 'Times New Roman', serif";
 
 const Crown: React.FC<{frame: number}> = ({frame}) => (
-	<ThreeCanvas width={WIDTH} height={HEIGHT} camera={{fov: 30, position: [0, 0.4, 5]}}>
+	<ThreeCanvas width={WIDTH} height={HEIGHT} gl={{preserveDrawingBuffer: true}} camera={{fov: 30, position: [0, 0.4, 5]}}>
 		<ambientLight intensity={0.6} />
 		<directionalLight position={[3, 4, 5]} intensity={2.5} color="#fff2cc" />
 		<pointLight position={[-3, -1, 3]} intensity={6} color="#ff9a6a" />

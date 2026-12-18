@@ -186,7 +186,7 @@ export const Scene3D: React.FC<{scene: ScheduledScene; episode: number}> = ({sce
 		);
 
 	return (
-		<ThreeCanvas width={WIDTH} height={HEIGHT} gl={{antialias: true}} camera={{fov: 35, position: [0, 2, 8]}}>
+		<ThreeCanvas width={WIDTH} height={HEIGHT} gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 35, position: [0, 2, 8]}}>
 			<CameraRig shot={shot} />
 			{set}
 			{scene.cast.map((who, i) => {

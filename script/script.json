@@ -1,0 +1,211 @@
+{
+  "title": "Hearts Without Crowns",
+  "characters": {
+    "tunde":  {"name": "Tunde",          "voice": "en-NG-AbeoNeural",  "rate": "+8%",  "pitch": "+0Hz"},
+    "chief":  {"name": "Chief Adeyemi",  "voice": "en-NG-AbeoNeural",  "rate": "-4%", "pitch": "-14Hz"},
+    "amaka":  {"name": "Amaka",          "voice": "en-NG-EzinneNeural","rate": "+8%",  "pitch": "+0Hz"},
+    "victoria":{"name": "Victoria",      "voice": "en-NG-EzinneNeural","rate": "+16%", "pitch": "+10Hz"},
+    "kemi":   {"name": "Mama Kemi",      "voice": "en-NG-EzinneNeural","rate": "-7%", "pitch": "-12Hz"}
+  },
+  "episodes": [
+    {
+      "id": 1,
+      "title": "The Heir Who Walked Away",
+      "scenes": [
+        {
+          "setting": "penthouse",
+          "caption": "Lagos. The Adeyemi penthouse, Ikoyi.",
+          "cast": ["chief", "tunde"],
+          "lines": [
+            ["chief", "Tunde, my son. The board meeting is at nine tomorrow. Everyone is expecting the heir of Adeyemi Holdings to be there, wearing that gold watch I gave you."],
+            ["tunde", "Papa, I will not be at the board meeting tomorrow. I have made a decision, and I want you to hear it from my own mouth."],
+            ["chief", "A decision? Since when does my son make decisions without consulting his father? Sit down and tell me what is on your mind."],
+            ["tunde", "Every woman I have ever courted fell in love with the cars, the watch, and the name Adeyemi. Not one of them ever asked me what I dream about."],
+            ["chief", "And Victoria? She comes from a good family. Her father and I have done business for twenty years."],
+            ["tunde", "Victoria asked me which island we would buy for our wedding before she asked me how my day was. Papa, I want a heart that is not for sale."],
+            ["chief", "So what will you do? Walk the streets of Lagos like an ordinary man?"],
+            ["tunde", "Exactly that. No drivers, no credit cards, no title. Just Tunde, a man with two hands and an honest heart. I will work for my bread like everybody else."],
+            ["chief", "Hmm. When I was your age, I sold kerosene by the roadside in Ibadan. I did not choose hardship, hardship chose me. You are choosing it."],
+            ["tunde", "Then give me your blessing to choose it, Papa. Give me six months."],
+            ["chief", "Six months. If you come back with nothing but blisters, at least you will come back with wisdom. Go well, my son. And keep your phone switched on for your mother's sake."],
+            ["tunde", "Thank you, Papa. Here is the watch. Keep it for me until I have earned the right to wear it again."]
+          ]
+        },
+        {
+          "setting": "market",
+          "rain": true,
+          "caption": "One week later. Oja Tuntun market, in the rain.",
+          "cast": ["kemi", "tunde", "amaka"],
+          "lines": [
+            ["kemi", "Ah! This rain has no respect for old women! My tomatoes, my peppers, everything will fall inside the gutter!"],
+            ["tunde", "Mama, please, let me help you. Give me the basket. Where are you going?"],
+            ["kemi", "God bless you, young man. Just to that blue shop at the end of the row. My knees are not what they used to be."],
+            ["tunde", "Hold my arm, Mama. Step carefully. The ground is slippery here."],
+            ["amaka", "Mama Kemi! Come, come under my umbrella before you catch cold. And you too, sir, you are soaked to the bone."],
+            ["kemi", "Amaka, my daughter! This young man carried my basket all the way from the fish sellers. Nobody does that these days."],
+            ["amaka", "Then he deserves more than an umbrella. Please, both of you, come inside my shop. I just made fresh ginger tea."],
+            ["tunde", "That is very kind of you. I do not want to be a bother."],
+            ["amaka", "A bother? Sir, in my mother's house, a stranger who helps an elder is never a bother. Come."]
+          ]
+        },
+        {
+          "setting": "shop",
+          "rain": true,
+          "caption": "Amaka's Stitches and Loaves.",
+          "cast": ["kemi", "tunde", "amaka"],
+          "lines": [
+            ["amaka", "Here is your tea, Mama. Not too hot. And this one is for you, sir. I put extra ginger, it will chase the cold away."],
+            ["tunde", "Thank you. Mm. This is wonderful. I have tasted tea in five-star hotels that was not half as good as this."],
+            ["amaka", "Five-star hotels? You must be a very lucky man, or a very good storyteller."],
+            ["tunde", "A little of both, perhaps. My name is Tunde."],
+            ["amaka", "I am Amaka. I sew clothes in the morning and I bake bread in the afternoon. On a good day, I do both at the same time."],
+            ["kemi", "And she sells it cheap for the poor children on this street. Too cheap, if you ask me. This girl will never be rich."],
+            ["amaka", "Mama, rich is not only in the pocket. If I can sleep with a clean conscience and a full stomach, I am rich enough."],
+            ["tunde", "I have not heard anybody say that in a very long time."],
+            ["amaka", "So, Tunde, what brings you to our market in this weather? You do not look like you are from around here."],
+            ["tunde", "Honestly, I am looking for work. Any honest work. I can carry, I can clean, I can learn whatever you teach me."],
+            ["amaka", "Hmm. My delivery boy just travelled to his village. I cannot pay much. Two thousand naira a day, plus lunch."],
+            ["tunde", "Plus lunch? Then it is a deal. When do I start?"],
+            ["amaka", "Six o'clock tomorrow morning. The dough does not wait for anybody, and neither do I."],
+            ["kemi", "Ehen! Young man, you have just found yourself a strict madam. Do not come late o!"],
+            ["tunde", "I will be here at half past five, Madam Amaka."],
+            ["amaka", "Just Amaka is fine. Finish your tea, and welcome to the family."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Flour, Thread and Laughter",
+      "scenes": [
+        {
+          "setting": "shop",
+          "caption": "The next morning, 5:30 a.m.",
+          "cast": ["tunde", "amaka"],
+          "lines": [
+            ["amaka", "Ah, you actually came at half past five. I am impressed. Wash your hands, and help me knead this dough."],
+            ["tunde", "Like this? Push and fold, push and fold?"],
+            ["amaka", "Gently, Tunde! You are kneading bread, not fighting a wrestling match. Feel it. When it is soft like a baby's cheek, it is ready."],
+            ["tunde", "Soft like a baby's cheek. I see. My dough looks more like a rock."],
+            ["amaka", "Then we will call it rock bread and sell it to builders! Come, let me show you again."],
+            ["tunde", "You laugh very easily, Amaka."],
+            ["amaka", "Life is hard enough without forgetting how to laugh. My mother taught me that. She raised four of us with one sewing machine."],
+            ["tunde", "Is that the same machine in the corner?"],
+            ["amaka", "The very one. Thirty years old and still stronger than me. One day, I want to open a training school, so that girls on this street can learn a trade and stand on their own feet."],
+            ["tunde", "That is a beautiful dream. I think you will do it."],
+            ["amaka", "By God's grace. Now, the dough has rested. Put the trays in the oven, and please, watch them this time."]
+          ]
+        },
+        {
+          "setting": "shop",
+          "caption": "Three weeks later.",
+          "cast": ["kemi", "tunde", "amaka"],
+          "lines": [
+            ["kemi", "Tunde! Tunde! Something is smelling like a burning bush in here!"],
+            ["tunde", "The bread! Oh no, not again. Amaka, I am so sorry. I was fixing the hem of Mrs Bello's dress."],
+            ["amaka", "You were sewing? Let me see. Hmm, this hem is straight. Very straight. Who taught you this?"],
+            ["tunde", "You did. I have been watching you every evening."],
+            ["amaka", "So you can now sew, but you still cannot bake. We will make a tailor of you, and leave the oven for me."],
+            ["kemi", "Eh, look at the two of you, smiling like children who stole meat from the pot. Amaka, this young man is not just a worker o."],
+            ["amaka", "Mama, please! Go and sell your tomatoes."],
+            ["kemi", "I am going, I am going. But old eyes see far. Remember I said it."],
+            ["tunde", "What did she mean by that?"],
+            ["amaka", "Do not mind her. Come, it is lunchtime. I brought jollof rice and fried plantain. We will share it."],
+            ["tunde", "You always bring food for me. One day I will cook for you."],
+            ["amaka", "You? The man who burns bread? I will hold you to that promise, Tunde. But I will keep a fire extinguisher close by."]
+          ]
+        },
+        {
+          "setting": "sunset",
+          "caption": "That evening, on the rooftop above the shop.",
+          "cast": ["tunde", "amaka"],
+          "lines": [
+            ["amaka", "This is my favourite place in all of Lagos. When the sun goes down over the water, all the noise of the market just disappears."],
+            ["tunde", "It is beautiful. I used to watch sunsets from very high buildings, but I never really saw them. I was always too busy."],
+            ["amaka", "Too busy doing what? You never talk about your past, Tunde."],
+            ["tunde", "My past was full of things, Amaka. Fine things. But it was empty of people who saw me for who I am."],
+            ["amaka", "I see you. I see a man who arrives before the sun, who carries old women's baskets, who learns to sew so that I do not stay up late."],
+            ["tunde", "And I see a woman who gives bread to children who cannot pay, who laughs at my rock bread, and who never once asked me what I own."],
+            ["amaka", "Why would I ask? What a person owns can be taken away in one night. Who a person is, that one stays."],
+            ["tunde", "Amaka, there is something I need to tell you. Something about my family."],
+            ["amaka", "Tunde, look at that sky. Whatever it is, tell me when you are ready. I am not going anywhere."]
+          ]
+        },
+        {
+          "setting": "penthouse",
+          "caption": "Meanwhile, across the city.",
+          "cast": ["chief", "victoria"],
+          "lines": [
+            ["victoria", "Chief, with all due respect, it has been two months. Where is Tunde? His phone goes straight to voicemail, and the society pages are asking questions."],
+            ["chief", "Victoria, my son is a grown man. He is where he needs to be."],
+            ["victoria", "I have my own sources, sir. My driver saw him at Oja Tuntun market, carrying bread trays for some little tailor girl."],
+            ["chief", "Then your driver has sharp eyes. What do you intend to do with this information?"],
+            ["victoria", "Bring him home, of course, where he belongs. Every woman has a price, Chief. I will simply find hers."],
+            ["chief", "Be careful, my daughter. Some things in this world cannot be bought. I learned that lesson late in life. I pray you learn it early."]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Cheque",
+      "scenes": [
+        {
+          "setting": "shop",
+          "caption": "The next afternoon.",
+          "cast": ["victoria", "amaka"],
+          "lines": [
+            ["victoria", "So this is the famous shop. Small. Very small. You must be Amaka."],
+            ["amaka", "Good afternoon, madam. Yes, I am Amaka. Would you like a dress made, or some fresh bread?"],
+            ["victoria", "Neither, darling. I am Victoria. Tunde's Victoria. I am sure he has not mentioned me."],
+            ["amaka", "He has not. But you are welcome all the same. Please, have a seat."],
+            ["victoria", "I will stand, thank you. Let me be direct. Do you know who Tunde really is? He is Babatunde Adeyemi, heir to Adeyemi Holdings. He owns more cars than this whole street."],
+            ["amaka", "I know the man who kneads my dough and sews my hems. I did not know his surname was so heavy."],
+            ["victoria", "Well, now you know. And a girl like you cannot carry that kind of name. So I have brought you a gift. This cheque is for fifty million naira."],
+            ["amaka", "Fifty million naira? For what, madam?"],
+            ["victoria", "For your silence, and your absence. Close this shop, move to Abuja, and never see Tunde again. With this money, you will never need to bake another loaf of bread."],
+            ["amaka", "Madam, please, put your cheque back inside your bag."],
+            ["victoria", "Do not be foolish. You will never see this kind of money in your whole life."],
+            ["amaka", "Maybe not. But I have seen something you have not. I have seen Tunde laugh with flour on his face. I have seen him give his own lunch to a hungry child. That is not for sale, and neither am I."],
+            ["victoria", "Everybody has a price."],
+            ["amaka", "Then you have met the wrong somebody today. My mother raised me with one sewing machine and a lot of dignity. I will not sell that for any amount. Good afternoon, madam."]
+          ]
+        },
+        {
+          "setting": "shop",
+          "caption": "A voice from the doorway.",
+          "cast": ["victoria", "chief", "amaka", "tunde"],
+          "lines": [
+            ["chief", "Well spoken, my daughter. Very well spoken."],
+            ["victoria", "Chief! What are you doing here?"],
+            ["chief", "I followed you, Victoria, because I was worried for an innocent young woman. I see now that I did not need to worry. She is stronger than both of us."],
+            ["tunde", "Papa? Victoria? Amaka, what is going on here?"],
+            ["amaka", "Tunde. Or should I call you Babatunde Adeyemi? This lady offered me fifty million naira to disappear from your life."],
+            ["tunde", "Victoria, how could you? Amaka, I wanted to tell you myself. I tried, on the rooftop. I was afraid that the truth would change the way you look at me."],
+            ["amaka", "You should have trusted me, Tunde. It hurts that you hid it. But I understand why. You wanted to be loved for yourself."],
+            ["tunde", "Can you forgive me?"],
+            ["amaka", "You helped Mama Kemi when you thought nobody was watching. You worked for two thousand naira a day without one complaint. A man like that, I can forgive."],
+            ["victoria", "I think I should leave. Chief, Tunde, I am sorry. I thought money could solve everything."],
+            ["chief", "Go in peace, Victoria. And learn from today, as I have."]
+          ]
+        },
+        {
+          "setting": "sunset",
+          "caption": "Sunset, on the rooftop.",
+          "cast": ["chief", "amaka", "tunde"],
+          "lines": [
+            ["chief", "Amaka, I came to this market thinking I would rescue my son from a mistake. Instead, I found the best decision he has ever made."],
+            ["amaka", "Chief, you are too kind. I am only a tailor and a baker."],
+            ["chief", "Only? I started as a kerosene seller. Never say only, my daughter. Integrity is worth more than every company I own."],
+            ["tunde", "Papa, I have not finished my six months. But I have found what I was looking for."],
+            ["chief", "I can see that. Tunde, Amaka, you have my full blessing. And Amaka, that training school you dream about, the Adeyemi Foundation would be honoured to help you build it."],
+            ["amaka", "Thank you, sir. But I will build it the way I bake bread, one honest step at a time. Tunde can help, if he promises not to burn anything."],
+            ["tunde", "I promise. Amaka, I came looking for a woman with no interest in crowns. I found a queen."],
+            ["amaka", "And I found a man who did not need a crown to be a king. Hold my hand, Tunde. Let us watch the sun go down."],
+            ["chief", "Ah. Hearts without crowns. Their mother would have been so proud. Come, let me go and buy some bread before it finishes."]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -111,11 +111,11 @@ const HairPiece: React.FC<{look: Look}> = ({look}) => {
 			return (
 				<group>
 					<mesh position={[0, 0.01, -0.015]} scale={[1.12, 1.12, 1.1]}>
-						<sphereGeometry args={[0.155, 20, 14, 0, Math.PI * 2, 0, Math.PI * 0.62]} />
+						<sphereGeometry args={[0.155, 20, 14, 0, Math.PI * 2, 0, Math.PI * 0.4]} />
 						<Mat color={hc} rough={0.4} />
 					</mesh>
-					<mesh position={[0, -0.07, -0.06]}>
-						<cylinderGeometry args={[0.17, 0.18, 0.16, 20, 1, true, Math.PI * 0.62, Math.PI * 1.76]} />
+					<mesh position={[0, -0.02, -0.01]}>
+						<cylinderGeometry args={[0.172, 0.185, 0.2, 20, 1, true, Math.PI * 0.32, Math.PI * 1.36]} />
 						<meshStandardMaterial color={hc} roughness={0.4} side={THREE.DoubleSide} />
 					</mesh>
 				</group>

@@ -8,7 +8,8 @@ Tunde, a billionaire heir, walks away from his cars, his gold watch and his stat
 
 | File | What |
 | --- | --- |
-| `out/movie.mp4` | The full movie (all three episodes) |
+| `out/movie.mp4` | The full movie (all three episodes), 720p |
+| `out/movie-small.mp4` | The full movie at 480p, under 25 MB for phones |
 | `out/ep1.mp4` | Episode 1: The Heir Who Walked Away |
 | `out/ep2.mp4` | Episode 2: Flour, Thread and Laughter |
 | `out/ep3.mp4` | Episode 3: The Cheque |
